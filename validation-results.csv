@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal input: reset=0 enable=1 a=1 b=1,1,1,PASS,test-log.txt (line V01)
+V02,Missing input (synthetic): input_b unknown (x),x,x,PASS,test-log.txt (line V02)
+V03,Constraint violation (synthetic): enable unknown (x),x,x,PASS,test-log.txt (line V03)
+V04,Reset priority: reset=1 enable=1 a=1 b=1,0,0,PASS,test-log.txt (line V04)
+V05,Reset with unknown input: reset=1 b=x,0,0,PASS,test-log.txt (line V05)
+T01-T16,All 16 rows of practice-data.csv,see practice-data.csv,16 of 16 match,PASS,test-log.txt (lines T01 to T16)
